@@ -1,0 +1,16 @@
+[gd_scene load_steps=4 format=3 uid="uid://c7qgs3ktwk1rs"]
+
+[ext_resource type="Script" uid="uid://bst5nbyp2urgo" path="res://mob.gd" id="1_ftysp"]
+[ext_resource type="PackedScene" uid="uid://ogik4s70pgwl" path="res://characters/slime/slime.tscn" id="2_pjkx0"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_q3lt1"]
+radius = 46.0
+
+[node name="Mob" type="CharacterBody2D"]
+script = ExtResource("1_ftysp")
+
+[node name="Slime" parent="." instance=ExtResource("2_pjkx0")]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(0, -35)
+shape = SubResource("CircleShape2D_q3lt1")
